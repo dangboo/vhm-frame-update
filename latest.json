@@ -1,6 +1,6 @@
 {
- "version": "2026.1216.3",
- "bundle": "pf-2026.1216.3.tar.gz",
- "sha256": "48a5ac97ab99063df2be0cdda5716fb0095e21df04f10ad4f3af47b5ac4f98c4",
- "sig": "bDovSSi/9XA6SU87kIBfQNZ2c/MNc4g2sde9ohuzSVTUSs4WxPpDeEhgmhXCvkGhF2qAqBNNkATHVSUWTbZWDA=="
+ "version": "2026.1216.4",
+ "bundle": "pf-2026.1216.4.tar.gz",
+ "sha256": "48cb8635bc6ccf4506966546f0a2538f2d72feed682e7bf536e357bb17cb93de",
+ "sig": "USISFTRj+v914+rpEZw8J3YYxw6ZuJ//Vk8ABOC4zZE7lFGzbtaSnYmpZJF5zoJb8Hv/MEF5xNhuFeC1S6vsDQ=="
 }
